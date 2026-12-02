@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>محمد هاني | Mohamed Hani - Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&family=Cairo:wght@400;600;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ================= Navbar ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo"><span class="logo-icon"><i class="fa-solid fa-code"></i></span> محمد هاني</a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active">الرئيسية</a>
+        <a href="#about" class="nav-link">عني</a>
+        <a href="#skills" class="nav-link">المهارات</a>
+        <a href="#portfolio" class="nav-link">أعمالي</a>
+        <a href="#experience" class="nav-link">الخبرة</a>
+        <a href="#testimonials" class="nav-link">آراء العملاء</a>
+        <a href="#contact" class="nav-link">تواصل</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="تبديل الوضع">
+          <i class="fa-solid fa-sun icon-sun"></i>
+          <i class="fa-solid fa-moon icon-moon"></i>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" aria-label="القائمة"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= Hero ================= -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <span class="badge"><span class="dot"></span> متاح للشغل الحر</span>
+          <p class="hello">مرحباً، أنا 👋</p>
+          <h1 class="gradient-text">محمد هاني</h1>
+          <p class="name-en">Mohamed Hani</p>
+          <span class="role-chip"><i class="fa-solid fa-code"></i> Frontend Developer</span>
+          <p class="lead">بحوّل أفكارك لـ <span class="gradient-text">تجارب رقمية مميزة</span>. متخصص في بناء مواقع وتطبيقات ويب حديثة بأحدث التقنيات.</p>
+          <div class="hero-btns">
+            <a href="#portfolio" class="btn btn-primary">استكشف أعمالي <i class="fa-solid fa-arrow-left"></i></a>
+            <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i> تواصل معي</a>
+          </div>
+          <div class="tech-chips">
+            <span><i class="fa-brands fa-react"></i> React</span>
+            <span><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span><i class="fa-brands fa-css3-alt"></i> CSS</span>
+            <span><i class="fa-brands fa-git-alt"></i> Git</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="avatar-ring">
+            <div class="avatar"><span class="initials">MH</span></div>
+          </div>
+          <span class="float-icon f1"><i class="fa-brands fa-react"></i></span>
+          <span class="float-icon f2"><i class="fa-brands fa-vuejs"></i></span>
+          <span class="float-icon f3"><i class="fa-brands fa-figma"></i></span>
+          <span class="float-icon f4"><i class="fa-solid fa-code"></i></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= About ================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">من أنا</span>
+          <h2>عن <span class="gradient-text">محمد هاني</span></h2>
+          <div class="bar"></div>
+        </div>
+        <div class="about-grid">
+          <div class="card about-text">
+            <h3>"بحب أحوّل الأفكار لواقع رقمي"</h3>
+            <p>أنا محمد هاني (Mohamed Hani)، مطور واجهات أمامية شغوف ببناء مواقع ويب حديثة ومتجاوبة، بهتم بالتفاصيل وبحب أخلّي تجربة المستخدم سهلة وجميلة.</p>
+            <p>بدرس وبطوّر نفسي في Route، وبشتغل بـ HTML و CSS و JavaScript و Bootstrap، وبتعلم React عشان أبني تطبيقات أقوى.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-circle-check"></i> تطوير تطبيقات ويب متكاملة</li>
+              <li><i class="fa-solid fa-circle-check"></i> تصميم واجهات مستخدم حديثة وجذابة</li>
+              <li><i class="fa-solid fa-circle-check"></i> تحسين الأداء وسرعة التحميل</li>
+              <li><i class="fa-solid fa-circle-check"></i> مواقع متجاوبة مع جميع الأجهزة</li>
+            </ul>
+          </div>
+          <div class="card code-card" dir="ltr">
+            <div class="code-top"><span></span><span></span><span></span><em>me.js</em></div>
+<pre><code><span class="c">// من أنا باختصار</span>
+<span class="k">const</span> me = {
+  name: <span class="s">"محمد هاني"</span>,
+  title: <span class="s">"Frontend Developer"</span>,
+  nameEn: <span class="s">"Mohamed Hani"</span>,
+  location: <span class="s">"Egypt 🇪🇬"</span>,
+  skills: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JS"</span>, <span class="s">"React"</span>],
+  available: <span class="k">true</span>,
+};
+<span class="k">export default</span> me;</code></pre>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="card stat"><strong>4+</strong><span>مشاريع</span></div>
+          <div class="card stat"><strong>Route</strong><span>Front-End Trainee</span></div>
+          <div class="card stat"><strong>RTL</strong><span>تصميمات عربية</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Skills ================= -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">ما أتقنه</span>
+          <h2>المهارات <span class="gradient-text">والتقنيات</span></h2>
+          <div class="bar"></div>
+        </div>
+        <div class="skills-grid">
+          <div class="card skill"><i class="fa-brands fa-html5"></i><h4>HTML5</h4><p>هيكلة صفحات سليمة وقابلة للوصول</p></div>
+          <div class="card skill"><i class="fa-brands fa-css3-alt"></i><h4>CSS3</h4><p>تصميمات متجاوبة وأنيميشن ناعم</p></div>
+          <div class="card skill"><i class="fa-brands fa-js"></i><h4>JavaScript</h4><p>تعامل احترافي مع الـ DOM والـ Events</p></div>
+          <div class="card skill"><i class="fa-brands fa-react"></i><h4>React.js</h4><p>بناء تطبيقات تفاعلية بالـ Components</p></div>
+          <div class="card skill"><i class="fa-brands fa-bootstrap"></i><h4>Bootstrap</h4><p>بناء واجهات سريعة ومنظمة</p></div>
+          <div class="card skill"><i class="fa-brands fa-git-alt"></i><h4>Git & GitHub</h4><p>إدارة الكود والعمل في فريق</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Portfolio (Tabs) ================= -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">أعمالي</span>
+          <h2>معرض <span class="gradient-text">المشاريع</span></h2>
+          <div class="bar"></div>
+        </div>
+
+        <div class="tabs" id="portfolio-tabs" role="tablist">
+          <button class="tab active" data-filter="all" role="tab" aria-selected="true">الكل</button>
+          <button class="tab" data-filter="web" role="tab" aria-selected="false">مواقع الويب</button>
+          <button class="tab" data-filter="landing" role="tab" aria-selected="false">صفحات الهبوط</button>
+          <button class="tab" data-filter="dashboard" role="tab" aria-selected="false">لوحات التحكم</button>
+          <button class="tab" data-filter="education" role="tab" aria-selected="false">مواقع تعليمية</button>
+        </div>
+
+        <div class="projects" id="projects">
+          <article class="card project" data-category="landing">
+            <div class="thumb t4"><i class="fa-solid fa-house"></i></div>
+            <span class="tag">صفحة هبوط</span>
+            <h4>EliteHomes – موقع عقارات</h4>
+            <p>صفحة هبوط متجاوبة لشركة عقارات: فورم بحث عن العقارات بفلاتر، عقارات مميزة، خدمات، آراء العملاء، أسئلة شائعة (Accordion) وفورم تواصل. (نوفمبر 2026)</p>
+            <div class="chips"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div>
+          </article>
+          <article class="card project" data-category="web">
+            <div class="thumb t7"><i class="fa-solid fa-gamepad"></i></div>
+            <span class="tag">موقع ويب</span>
+            <h4>GameArena – موقع ألعاب و eSports</h4>
+            <p>موقع متجاوب للألعاب والرياضات الإلكترونية: Hero، معرض ألعاب، خدمات، كروت فريق العمل وفورم تواصل. (أكتوبر 2026)</p>
+            <div class="chips"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div>
+            <a class="gh-link" href="https://github.com/MoAbo3ita/assignment6" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> الكود على GitHub</a>
+          </article>
+          <article class="card project" data-category="dashboard">
+            <div class="thumb t5"><i class="fa-solid fa-wallet"></i></div>
+            <span class="tag">لوحة تحكم</span>
+            <h4>مدبّر – داشبورد المصاريف الشخصية</h4>
+            <p>داشبورد عربي (RTL) لإدارة الفلوس: ملخص الرصيد، جدول المعاملات، متابعة الميزانية، الفواتير الشهرية ووسائل الدفع. (أكتوبر 2026)</p>
+            <div class="chips"><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>RTL</span></div>
+            <a class="gh-link" href="https://github.com/MoAbo3ita/assignment5" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> الكود على GitHub</a>
+          </article>
+          <article class="card project" data-category="education">
+            <div class="thumb t6"><i class="fa-solid fa-book-open"></i></div>
+            <span class="tag">موقع تعليمي</span>
+            <h4>موسوعة تعلّم تطوير الويب</h4>
+            <p>موقع مرجعي بالعربي بيشرح HTML و CSS و JavaScript (الـ Layout، الـ Responsive، الـ Functions، الـ DOM والـ Events) بأمثلة كود. (مارس 2026)</p>
+            <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a class="gh-link" href="https://github.com/MoAbo3ita/HTML" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> الكود على GitHub</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Experience ================= -->
+    <section id="experience" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">مسيرتي المهنية</span>
+          <h2>الخبرة <span class="gradient-text">العملية</span></h2>
+          <div class="bar"></div>
+        </div>
+        <div class="timeline">
+          <div class="card t-item">
+            <span class="date">2026 - الآن</span>
+            <h4>Front-End Development Trainee</h4>
+            <h5>Route Academy</h5>
+            <p>بدرس تطوير الواجهات الأمامية: HTML و CSS و Bootstrap و JavaScript، وبطبّق على مشاريع حقيقية زي GameArena ومدبّر.</p>
+          </div>
+          <div class="card t-item">
+            <span class="date">مارس 2026</span>
+            <h4>أول مشروع: موسوعة تعلّم تطوير الويب</h4>
+            <h5>مشروع شخصي</h5>
+            <p>بنيت موقع مرجعي بالعربي بيشرح أساسيات الويب، وكان بداية رحلتي في الـ Frontend.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Testimonials (Carousel) ================= -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">آراء العملاء</span>
+          <h2>ماذا يقول <span class="gradient-text">العملاء</span></h2>
+          <div class="bar"></div>
+        </div>
+
+        <div class="carousel" id="carousel">
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="carousel-track">
+              <div class="slide"><div class="card testimonial">
+                <div class="person"><span class="av">أ</span><div><h4>أحمد السعيد</h4><p>مدير شركة</p></div></div>
+                <div class="stars">★★★★★</div>
+                <p>"شغل ممتاز وحلول مبتكرة لكل المشاكل اللي واجهتنا. الموقع عدّى كل توقعاتنا."</p>
+              </div></div>
+              <div class="slide"><div class="card testimonial">
+                <div class="person"><span class="av">س</span><div><h4>سيف أسامة</h4><p>ميديا باير</p></div></div>
+                <div class="stars">★★★★★</div>
+                <p>"المتجر بقى احترافي ومريح جداً في الاستخدام، ومبيعاتنا زادت بشكل واضح."</p>
+              </div></div>
+              <div class="slide"><div class="card testimonial">
+                <div class="person"><span class="av">خ</span><div><h4>خالد صلاح</h4><p>مدير تطوير أعمال</p></div></div>
+                <div class="stars">★★★★★</div>
+                <p>"مواعيد مظبوطة والتطبيق شغال زي الفل على كل الأجهزة. بنصح بيه جداً."</p>
+              </div></div>
+              <div class="slide"><div class="card testimonial">
+                <div class="person"><span class="av">ر</span><div><h4>أحمد الرفاعي</h4><p>جرافيك ديزاينر</p></div></div>
+                <div class="stars">★★★★★</div>
+                <p>"سمع طلباتنا كويس وقدّم أفكار برّه الصندوق. العملاء عجبهم الموقع جداً."</p>
+              </div></div>
+              <div class="slide"><div class="card testimonial">
+                <div class="person"><span class="av">ع</span><div><h4>عمر عادل</h4><p>مؤسس شركة ناشئة</p></div></div>
+                <div class="stars">★★★★★</div>
+                <p>"ساعدنا نحوّل الفكرة لواقع، والـ MVP كان ممتاز عشان نجذب مستثمرين."</p>
+              </div></div>
+              <div class="slide"><div class="card testimonial">
+                <div class="person"><span class="av">ك</span><div><h4>كريم ياسر</h4><p>صيدلي</p></div></div>
+                <div class="stars">★★★★★</div>
+                <p>"منظم جداً وبيرد بسرعة على أي تعديل. النتيجة أحسن من اللي كنا متخيلينه."</p>
+              </div></div>
+            </div>
+          </div>
+          <button class="carousel-btn prev" id="carousel-prev" aria-label="السابق"><i class="fa-solid fa-chevron-right"></i></button>
+          <button class="carousel-btn next" id="carousel-next" aria-label="التالي"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="dots" id="carousel-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Contact ================= -->
+    <section id="contact" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">تواصل معي</span>
+          <h2>يلا نبدأ <span class="gradient-text">مشروعك</span></h2>
+          <div class="bar"></div>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="card info"><i class="fa-solid fa-envelope"></i><div><h4>البريد الإلكتروني</h4><p><a href="mailto:midoaboeita235@gmail.com">midoaboeita235@gmail.com</a></p></div></div>
+            <div class="card info"><i class="fa-solid fa-location-dot"></i><div><h4>الموقع</h4><p>مصر · متاح للعمل عن بُعد</p></div></div>
+            <div class="socials">
+              <a href="https://github.com/MoAbo3ita" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/mohamed-hani-99bb6244a/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="mailto:midoaboeita235@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+          </div>
+          <form class="card contact-form" onsubmit="event.preventDefault()">
+            <div class="row">
+              <label>الاسم الكامل<input type="text" placeholder="اكتب اسمك"></label>
+              <label>البريد الإلكتروني<input type="email" placeholder="example@mail.com"></label>
+            </div>
+            <label>نوع المشروع
+              <select><option>اختر نوع المشروع</option><option>موقع ويب</option><option>تطبيق</option><option>تصميم</option></select>
+            </label>
+            <label>تفاصيل المشروع<textarea rows="5" placeholder="احكيلي عن فكرتك..."></textarea></label>
+            <button class="btn btn-primary" type="submit"><i class="fa-solid fa-paper-plane"></i> ابعت الرسالة</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> محمد هاني. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <!-- ================= Settings Sidebar ================= -->
+  <button class="settings-toggle" id="settings-toggle" aria-label="تخصيص المظهر"><i class="fa-solid fa-gear"></i></button>
+  <div class="overlay" id="overlay"></div>
+  <aside class="settings" id="settings" aria-hidden="true">
+    <div class="settings-head">
+      <h3>تخصيص المظهر</h3>
+      <button class="icon-btn" id="settings-close" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <h4>نوع الخط</h4>
+    <div class="font-options" id="font-options">
+      <button class="font-btn" data-font="Alexandria" style="font-family: Alexandria">Alexandria</button>
+      <button class="font-btn" data-font="Tajawal" style="font-family: Tajawal">Tajawal <small>الافتراضي</small></button>
+      <button class="font-btn" data-font="Cairo" style="font-family: Cairo">Cairo</button>
+    </div>
+
+    <h4>لون الثيم</h4>
+    <div class="color-options" id="color-options">
+      <button class="swatch" data-primary="#6366f1" data-secondary="#8b5cf6" title="Purple Blue"></button>
+      <button class="swatch" data-primary="#ec4899" data-secondary="#f97316" title="Pink Orange"></button>
+      <button class="swatch" data-primary="#10b981" data-secondary="#059669" title="Green Emerald"></button>
+      <button class="swatch" data-primary="#3b82f6" data-secondary="#06b6d4" title="Blue Cyan"></button>
+      <button class="swatch" data-primary="#ef4444" data-secondary="#f43f5e" title="Red Rose"></button>
+      <button class="swatch" data-primary="#f59e0b" data-secondary="#ea580c" title="Amber Orange"></button>
+    </div>
+
+    <button class="btn reset-btn" id="settings-reset"><i class="fa-solid fa-rotate-left"></i> إعادة الضبط</button>
+  </aside>
+
+  <!-- ================= Scroll To Top ================= -->
+  <button class="to-top" id="to-top" aria-label="الرجوع لأعلى"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
